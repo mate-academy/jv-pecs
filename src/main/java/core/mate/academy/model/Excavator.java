@@ -12,6 +12,30 @@ public class Excavator extends Machine {
     public Excavator() {
     }
 
+    public int getRotationAngle() {
+        return rotationAngle;
+    }
+
+    public void setRotationAngle(int rotationAngle) {
+        this.rotationAngle = rotationAngle;
+    }
+
+    public double getBucketCapacity() {
+        return bucketCapacity;
+    }
+
+    public void setBucketCapacity(double bucketCapacity) {
+        this.bucketCapacity = bucketCapacity;
+    }
+
+    public double getMaxDiggingDepth() {
+        return maxDiggingDepth;
+    }
+
+    public void setMaxDiggingDepth(double maxDiggingDepth) {
+        this.maxDiggingDepth = maxDiggingDepth;
+    }
+
     @Override
     public void doWork() {
         System.out.println("Excavator started to work");
