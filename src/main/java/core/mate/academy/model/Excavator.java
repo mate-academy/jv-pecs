@@ -5,6 +5,10 @@ package core.mate.academy.model;
  * Do not remove no-args constructor
  */
 public class Excavator extends Machine {
+    private double maxDiggingDepth;
+    private double bucketCapacity;
+    private int rotationAngle;
+
     public Excavator() {
     }
 

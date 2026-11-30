@@ -5,6 +5,10 @@ package core.mate.academy.model;
  * Do not remove no-field constructor
  */
 public class Truck extends Machine {
+    private int maxPayload;
+    private int axleCount;
+    private boolean isTipperBodyRaised;
+
     public Truck() {
     }
 
